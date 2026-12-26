@@ -1,0 +1,84 @@
+{
+    "decks": [
+        {
+            "name": "Python",
+            "questions": [
+                {
+                    "text": "What is the correct file extension for Python?",
+                    "answer": "B",
+                    "choices": [
+                        "A) .java",
+                        "B) .py",
+                        "C) .cpp",
+                        "D) .html"
+                    ]
+                },
+                {
+                    "text": "Which keyword is used to define a function in Python?",
+                    "answer": "def",
+                    "choices": []
+                },
+                {
+                    "text": "Which data type stores True or False?",
+                    "answer": "A",
+                    "choices": [
+                        "A) bool",
+                        "B) str",
+                        "C) list",
+                        "D) int"
+                    ]
+                },
+                {
+                    "text": "Which symbol starts a single-line comment?",
+                    "answer": "#",
+                    "choices": []
+                },
+                {
+                    "text": "Which function displays output in Python?",
+                    "answer": "print",
+                    "choices": []
+                }
+            ]
+        },
+        {
+            "name": "DSA",
+            "questions": [
+                {
+                    "text": "Which data structure follows LIFO?",
+                    "answer": "A",
+                    "choices": [
+                        "A) Stack",
+                        "B) Queue",
+                        "C) Tree",
+                        "D) Graph"
+                    ]
+                },
+                {
+                    "text": "Which data structure follows FIFO?",
+                    "answer": "queue",
+                    "choices": []
+                },
+                {
+                    "text": "What is the time complexity of binary search on sorted data?",
+                    "answer": "B",
+                    "choices": [
+                        "A) O(n)",
+                        "B) O(log n)",
+                        "C) O(n\u00b2)",
+                        "D) O(1)"
+                    ]
+                },
+                {
+                    "text": "Which structure uses nodes connected by edges?",
+                    "answer": "graph",
+                    "choices": []
+                },
+                {
+                    "text": "Which traversal visits root, left, then right?",
+                    "answer": "preorder",
+                    "choices": []
+                }
+            ]
+        }
+    ]
+}
